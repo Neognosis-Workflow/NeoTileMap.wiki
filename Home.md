@@ -1,0 +1,1 @@
+A dedicated wiki will be coming for NeoTilemap in the future [You can read the original document here](https://docs.google.com/document/d/166W44Ow-MheTHnyUHAh98yyrvfIPuOLzklinTyGMoO0/edit?usp=sharing).
